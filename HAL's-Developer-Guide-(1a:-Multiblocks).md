@@ -246,4 +246,5 @@ However, there is still one optional thing to do in the main class, which is add
 ```
 Due to the fact that we never registered the Hydrator item directly, we must use SlimefunItem.getByItem to add it to the research pool.
 Congratulations! You have succesfully built your first multiblock machine!
+Add any new recipes to use by using the HYDRATOR_RECIPE we declared earlier.
 ```
