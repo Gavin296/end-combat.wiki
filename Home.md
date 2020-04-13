@@ -1,4 +1,9 @@
 Welcome to the wiki!
+
 # Overview
-Installing this plugin
+
+Installation Guide
+
 Addon Dev Guide
+
+Items
